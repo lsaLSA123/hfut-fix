@@ -1,0 +1,1 @@
+[{"name":"HFUT-Schedule 4.22.1.4","body":"修复版 4.22.1.4：\n· 修复「刷新登录状态」点击无反应\n· 课表缓存不再被空数据覆盖\n· 课表解析越界保护\n· 教务检查超时 20s→8s\n· 默认关闭运动模糊/层级模糊/着色器渲染，特效等级 Level 1，开启懒加载\n· 应用内更新指向修复版发布页","assets":[{"name":"4.22.1.4.apk","browser_download_url":"https://lsalsa123.github.io/hfut-fix/releases/download/Android/4.22.1.4.apk"}]}]
