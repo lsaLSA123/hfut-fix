@@ -1,0 +1,1 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>聚在工大 修复版</title><body style="font-family:sans-serif;padding:24px"><h2>聚在工大 修复版 (HFUT-Schedule 4.22.1.4)</h2><p>点击下载最新修复版：</p><p><a href="../download/Android/4.22.1.4.apk">4.22.1.4.apk</a></p><p>更新说明：修复「刷新登录状态」点击无反应；课表缓存不被空数据覆盖；课表解析越界保护；教务检查超时 20s→8s；默认关闭重特效。</p></body></html>
